@@ -1,3 +1,7 @@
+
+
+
+
 # Know Your Vote CO
 
 Know Your Vote CO is a web app that helps Colorado voters understand their own ballot for the November 2026 midterm. It gives a neutral, sourced summary of each contest, then shows how that contest relates to the voter's own views. It never recommends a vote.
@@ -7,6 +11,8 @@ It covers 33 federal and statewide contests: 19 candidate races and 14 ballot me
 The election has passed, so the app runs as a simulation of the days before it. By default, research uses only sources from before election day (November 3, 2026), and the app shows no results.
 
 Built for CSCI 498E/598E at the Colorado School of Mines, Fall 2026.
+
+https://github.com/user-attachments/assets/66561591-01fd-4d74-9bfe-b899db43935c
 
 ## What a voter does
 
